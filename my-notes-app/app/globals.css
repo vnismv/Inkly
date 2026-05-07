@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: rgba(168, 85, 247, 0.35);
+  color: #fafafa;
+}
+
+.inkly-radial-bg {
+  background:
+    radial-gradient(circle at 25% 20%, rgba(168, 85, 247, 0.18) 0%, rgba(168, 85, 247, 0) 45%),
+    radial-gradient(circle at 75% 80%, rgba(192, 132, 252, 0.12) 0%, rgba(192, 132, 252, 0) 50%),
+    #0a0a0a;
+}
+
+.inkly-card {
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #1f1f1f;
+  border-radius: 1rem;
+}
+
+.inkly-glow-hover {
+  transition: all 300ms ease;
+}
+
+.inkly-glow-hover:hover {
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+}
